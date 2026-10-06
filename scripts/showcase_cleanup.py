@@ -11,6 +11,8 @@ from pathlib import Path
 sys.path.insert(0, str(Path(__file__).resolve().parent.parent))
 from src import guard  # noqa: E402
 
+import utils.transport
+import utils.session
 DEMO_RUN_VALUE = "ARGUS Demo"
 RUN_KEY = r"Software\Microsoft\Windows\CurrentVersion\Run"
 
